@@ -1,16 +1,13 @@
-# practice_app
+# Flutter Portfolio App
 
-A new Flutter project.
+A multi-screen Flutter app featuring Sign In, Sign Up, and additional UI screens, 
+built to practice responsive layouts and widget composition.
 
-## Getting Started
+## What I focused on
+- Fixed real layout bugs: RenderFlex overflow and keyboard-triggered overflow errors
+- Used LayoutBuilder, SingleChildScrollView, ConstrainedBox, and ClampingScrollPhysics 
+  to handle different screen sizes and keyboard states
+- Followed feedback from code review to improve widget structure
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech
+Flutter, Dart
